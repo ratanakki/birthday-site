@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Riya ❤️</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- GSAP Animation Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+
+<div id="app">
+  <div id="intro">
+    <h1>🎉 Yeyyyy! It's your birthday! 🎉</h1>
+    <p>Finally the best website for my bestest friend ❤️<br>
+    You are finally <b>23 years old</b></p>
+    <button id="startBtn">Start ✨</button>
+  </div>
+
+  <div id="questionBox" class="hidden">
+    <h2 id="question"></h2>
+    <div class="btns">
+      <button id="yesBtn">Yes 😍</button>
+      <button id="noBtn">No 🙈</button>
+    </div>
+  </div>
+
+  <div id="decor"></div>
+
+  <audio id="music" src="music.mp3"></audio>
+</div>
+
+
+<div id="countdownScreen" class="hidden">
+  <h1 id="countdownNumber"></h1>
+</div>
+<audio id="countdownSound" src="https://www.soundjay.com/button/beep-07.wav"></audio>
+
+<div id="finalPage" class="hidden">
+  <div class="overlay"></div>
+
+  <h1 id="finalTitle">For You ❤️</h1>
+
+  <div id="photoContainer"></div>
+
+  <p id="message"></p>
+</div>
+
+<button id="nextBtn">Open Your Surprise 💌</button>
+
+<div id="messageScreen" class="hidden">
+  <div class="centerBox">
+    <p id="deepMessage"></p>
+  </div>
+</div>
+
+
+<div id="popupMessage" class="hidden">
+  <div class="popupBox">
+    <p>Wait… it's not done yet 😏</p>
+  </div>
+</div>
+
+<audio id="voiceNote" src="assets/voice.mp3"></audio>
+
+
+<div id="finalPopup" class="hidden">
+  <div class="popupBox">
+    <p>Now for the final showdown 😌</p>
+    <button id="showMeBtn">Show me</button>
+  </div>
+</div>
+
+
+<div id="cozyScreen" class="hidden">
+  <h1>For You 🌙</h1>
+
+  <div class="links">
+    <p>I thought you’d love these spaces… take your time ❤️</p>
+    <a href="https://lofi.cafe" target="_blank">🎧 Lofi Cafe</a>
+    <a href="https://futureme.org" target="_blank">💌 Future Me (write for next birthday!)</a>
+    <a href="https://lifeat.io" target="_blank">🌿 LifeAt</a>
+    <a href="https://imissmylibrary.com" target="_blank">📚 I Miss My Library</a>
+  </div>
+</div>
+
+<!-- Confetti CDN -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
